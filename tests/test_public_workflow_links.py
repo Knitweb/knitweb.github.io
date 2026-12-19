@@ -262,11 +262,22 @@ def test_chemistry_mineral_seed_data_integrity() -> None:
         assert sum(row["mass_percent_bps"] for row in mineral["ideal_formula_mass_percent"]) == 10000
         assert mineral["composition_basis"] == "ideal_formula_mass_percent_from_formula"
 
-    for edge in edges:
+    contains_element_edges = [edge for edge in edges if edge["rel"] == "contains-element"]
+    assert contains_element_edges, "expected at least one contains-element edge"
+    for edge in contains_element_edges:
         assert edge["source"] in mineral_ids
         assert edge["target"] in element_ids
-        assert edge["rel"] == "contains-element"
         assert 0 < edge["weight_bps"] <= 10000
+
+    # Beyond contains-element, this dataset also carries isomorphous-substitution
+    # and redox-couple edges between pairs of elements; see
+    # tests/test_chemistry_edge_hierarchy.py for the detailed checks on those
+    # two edge types and on the importance tiering shared by all edges.
+    assert {edge["rel"] for edge in edges} == {
+        "contains-element",
+        "isomorphous-substitution",
+        "redox-couple",
+    }
 
     profile_symbols = {profile["symbol"] for profile in data["enrichment_profiles"]}
     for symbol in ("Si", "Li", "V", "U", "Fe"):
