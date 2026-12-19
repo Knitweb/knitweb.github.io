@@ -152,7 +152,7 @@ def test_named_literature_constants_for_the_fe_cr_v_example_pairs() -> None:
 
     assert build.STANDARD_REDUCTION_POTENTIAL_V["Fe3+/Fe2+"]["volts"] == 0.771
     assert build.STANDARD_REDUCTION_POTENTIAL_V["Cr2O7^2-/Cr3+"]["volts"] == 1.36
-    assert build.STANDARD_REDUCTION_POTENTIAL_V["VO2+/VO2+_V5_V4"]["volts"] == 1.000
+    assert build.STANDARD_REDUCTION_POTENTIAL_V["VO2^+/VO^2+"]["volts"] == 1.000
 
 
 def test_redox_couple_seed_only_references_known_couples() -> None:

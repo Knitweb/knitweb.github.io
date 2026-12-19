@@ -337,6 +337,12 @@ function impBadge(importance){
   return make("span", `imp imp-${importance}`, importance);
 }
 
+function containsElementImportance(mineralId, symbol){
+  const edge = state.data.edges.find(item => item.rel === "contains-element"
+    && item.source === mineralId && item.target === `element:${symbol}`);
+  return edge ? edge.importance : "medium";
+}
+
 function edgeOtherSymbol(edge, symbol){
   const sourceSymbol = edge.source.replace("element:", "");
   const targetSymbol = edge.target.replace("element:", "");
@@ -355,7 +361,7 @@ function edgeSummaryText(edge){
       .join("; ");
   }
   if(edge.rel === "redox-couple"){
-    return `${edge.couple_a.label} ${edge.couple_a.volts} V vs ${edge.couple_b.label} ${edge.couple_b.volts} V (${edge.note})`;
+    return `${edge.couple_a.label} ${edge.couple_a.volts.toFixed(3)} V vs ${edge.couple_b.label} ${edge.couple_b.volts.toFixed(3)} V (${edge.note})`;
   }
   return "";
 }
@@ -659,9 +665,10 @@ function renderElement(record){
   if(profile){
     const list = make("div", "rank-list");
     profile.top_candidates.forEach(candidate => {
-      const item = make("button", "rank");
+      const importance = containsElementImportance(candidate.mineral_id, element.symbol);
+      const item = make("button", `rank imp-row-${importance}`);
       append(item, [
-        append(make("div", "rank-top"), [make("span", null, candidate.mineral_name), make("span", null, percent(candidate.mass_percent_bps))]),
+        append(make("div", "rank-top"), [make("span", null, candidate.mineral_name), append(make("span", null), [impBadge(importance), make("span", null, percent(candidate.mass_percent_bps))])]),
         make("small", null, `${candidate.formula} - ${shortBasis(candidate.composition_basis)}`)
       ]);
       item.addEventListener("click", () => selectRecord(candidate.mineral_id));
@@ -707,7 +714,8 @@ function renderMineral(record){
   contains.appendChild(make("h2", null, "Connected elements"));
   const links = make("div", "chips");
   mineral.element_symbols.forEach(symbol => {
-    const elementButton = make("button", "chip", `${symbol} - ${elementName(symbol)}`);
+    const importance = containsElementImportance(mineral.id, symbol);
+    const elementButton = make("button", `chip imp-row-${importance}`, `${symbol} - ${elementName(symbol)} (${importance})`);
     elementButton.addEventListener("click", () => selectRecord(`element:${symbol}`));
     links.appendChild(elementButton);
   });
@@ -773,9 +781,10 @@ function renderEnrichment(){
   clear(dom.enrichmentList);
   if(profile){
     profile.top_candidates.forEach(candidate => {
-      const row = make("button", "rank");
+      const importance = containsElementImportance(candidate.mineral_id, state.target);
+      const row = make("button", `rank imp-row-${importance}`);
       const top = make("div", "rank-top");
-      append(top, [make("span", null, candidate.mineral_name), make("span", null, percent(candidate.mass_percent_bps))]);
+      append(top, [make("span", null, candidate.mineral_name), append(make("span", null), [impBadge(importance), make("span", null, percent(candidate.mass_percent_bps))])]);
       const track = make("div", "comp-track");
       const fill = make("div", "comp-fill");
       fill.style.width = percent(candidate.mass_percent_bps);

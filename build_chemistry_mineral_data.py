@@ -288,9 +288,9 @@ STANDARD_REDUCTION_POTENTIAL_V = {
         "volts": 0.159,
         "half_reaction": "Cu2+ + e- -> Cu+",
     },
-    "VO2+/VO2+_V5_V4": {
+    "VO2^+/VO^2+": {
         "volts": 1.000,
-        "half_reaction": "VO2+ + 2H+ + e- -> VO2+ + H2O (V(V)/V(IV))",
+        "half_reaction": "VO2^+ + 2H+ + e- -> VO^2+ + H2O (V(V)/V(IV); the VRFB positive-electrolyte couple)",
     },
     "UO2^2+/U4+": {
         "volts": 0.327,
@@ -325,7 +325,7 @@ REDOX_COUPLE_SEED = [
     {
         "elements": ("U", "V"),
         "couple_a": "UO2^2+/U4+",
-        "couple_b": "VO2+/VO2+_V5_V4",
+        "couple_b": "VO2^+/VO^2+",
         "note": "Carnotite (K2(UO2)2(VO4)2.3H2O) ore processing separates U "
         "and V by exploiting that U(VI)/U(IV) and V(V)/V(IV) respond "
         "differently to the same redox/pH adjustment.",

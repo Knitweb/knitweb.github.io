@@ -1854,8 +1854,8 @@
         "volts": 0.327
       },
       "couple_b": {
-        "half_reaction": "VO2+ + 2H+ + e- -> VO2+ + H2O (V(V)/V(IV))",
-        "label": "VO2+/VO2+_V5_V4",
+        "half_reaction": "VO2^+ + 2H+ + e- -> VO^2+ + H2O (V(V)/V(IV); the VRFB positive-electrolyte couple)",
+        "label": "VO2^+/VO^2+",
         "volts": 1.0
       },
       "importance": "high",
