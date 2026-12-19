@@ -77,6 +77,22 @@ display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px;color:inh
 .badge.element{color:var(--accent);background:color-mix(in srgb,var(--accent) 10%,transparent)}
 .badge.mineral{color:var(--accent-2);background:color-mix(in srgb,var(--accent-2) 10%,transparent)}
 .badge.gold{color:var(--gold);background:color-mix(in srgb,var(--gold) 10%,transparent)}
+.rel-list{display:flex;flex-direction:column;gap:7px}
+.rel-row{display:flex;align-items:center;justify-content:space-between;gap:10px;border:1px solid var(--line);
+border-radius:8px;padding:8px 10px;background:var(--bg);cursor:pointer;color:inherit;text-align:left;width:100%}
+.rel-row:hover{border-color:var(--accent)}
+.rel-row .rel-main{display:flex;flex-direction:column;gap:2px;min-width:0}
+.rel-row .rel-note{color:var(--mut);font-size:11.5px}
+.imp{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;padding:2px 8px;
+font-size:10.5px;font-weight:780;text-transform:uppercase;letter-spacing:.03em;white-space:nowrap;flex-shrink:0}
+.imp-high{background:color-mix(in srgb,var(--accent-2) 20%,transparent);color:var(--accent-2);
+border:1px solid color-mix(in srgb,var(--accent-2) 45%,transparent)}
+.imp-medium{background:color-mix(in srgb,var(--gold) 14%,transparent);color:var(--gold);
+border:1px solid color-mix(in srgb,var(--gold) 35%,transparent)}
+.imp-low{background:var(--chip);color:var(--mut);border:1px solid var(--line)}
+.rel-row.imp-row-high{border-left:3px solid var(--accent-2)}
+.rel-row.imp-row-medium{border-left:3px solid var(--gold);opacity:.9}
+.rel-row.imp-row-low{border-left:3px solid var(--line);opacity:.75}
 .content{display:grid;grid-template-columns:minmax(360px,1fr) minmax(330px,470px);gap:16px;align-items:start}
 .detail,.enrichment{padding:16px}
 .detail-head{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:start}
@@ -315,6 +331,70 @@ function scoreItem(record, query){
   return Math.max(0, 360 - bestDistance * 55);
 }
 
+const IMPORTANCE_RANK = {high: 0, medium: 1, low: 2};
+
+function impBadge(importance){
+  return make("span", `imp imp-${importance}`, importance);
+}
+
+function containsElementImportance(mineralId, symbol){
+  const edge = state.data.edges.find(item => item.rel === "contains-element"
+    && item.source === mineralId && item.target === `element:${symbol}`);
+  return edge ? edge.importance : "medium";
+}
+
+function edgeOtherSymbol(edge, symbol){
+  const sourceSymbol = edge.source.replace("element:", "");
+  const targetSymbol = edge.target.replace("element:", "");
+  return sourceSymbol === symbol ? targetSymbol : sourceSymbol;
+}
+
+function elementEdgesOfType(symbol, rel){
+  const selfId = `element:${symbol}`;
+  return state.data.edges.filter(edge => edge.rel === rel && (edge.source === selfId || edge.target === selfId));
+}
+
+function edgeSummaryText(edge){
+  if(edge.rel === "isomorphous-substitution"){
+    return edge.ion_pairs
+      .map(pair => `${pair.ion_a} vs ${pair.ion_b}: radii differ ${pair.relative_radius_difference_percent}% (${pair.coordination}-coordinate)`)
+      .join("; ");
+  }
+  if(edge.rel === "redox-couple"){
+    return `${edge.couple_a.label} ${edge.couple_a.volts.toFixed(3)} V vs ${edge.couple_b.label} ${edge.couple_b.volts.toFixed(3)} V (${edge.note})`;
+  }
+  return "";
+}
+
+function renderRelationList(parent, title, rel, symbol){
+  const section = make("div", "section");
+  section.appendChild(make("h2", null, title));
+  const edges = elementEdgesOfType(symbol, rel)
+    .slice()
+    .sort((a, b) => (IMPORTANCE_RANK[a.importance] - IMPORTANCE_RANK[b.importance])
+      || edgeOtherSymbol(a, symbol).localeCompare(edgeOtherSymbol(b, symbol)));
+  if(!edges.length){
+    section.appendChild(make("p", "mut", "No curated pairs of this kind for this element yet."));
+    parent.appendChild(section);
+    return;
+  }
+  const list = make("div", "rel-list");
+  edges.forEach(edge => {
+    const otherSymbol = edgeOtherSymbol(edge, symbol);
+    const row = make("button", `rel-row imp-row-${edge.importance}`);
+    const main = make("div", "rel-main");
+    append(main, [
+      make("strong", null, `${otherSymbol} - ${elementName(otherSymbol)}`),
+      make("span", "rel-note", edgeSummaryText(edge))
+    ]);
+    append(row, [main, impBadge(edge.importance)]);
+    row.addEventListener("click", () => selectRecord(`element:${otherSymbol}`));
+    list.appendChild(row);
+  });
+  section.appendChild(list);
+  parent.appendChild(section);
+}
+
 function chip(text, className){
   return make("span", `chip${className ? ` ${className}` : ""}`, text);
 }
@@ -384,11 +464,16 @@ function renderStats(){
   clear(dom.stats);
   const isotopeCount = state.data.elements.reduce((count, element) => count + element.isotope_variants.length, 0);
   const visibleCount = filteredRecords({limit:false}).length;
+  const containsCount = state.data.edges.filter(edge => edge.rel === "contains-element").length;
+  const isomorphousCount = state.data.edges.filter(edge => edge.rel === "isomorphous-substitution").length;
+  const redoxCount = state.data.edges.filter(edge => edge.rel === "redox-couple").length;
   const stats = [
     [String(visibleCount), "visible records"],
     ["118", "elements"],
     [String(state.data.minerals.length), "minerals"],
-    [String(state.data.edges.length), "contains edges"],
+    [String(containsCount), "contains-element edges"],
+    [String(isomorphousCount), "isomorphous-substitution edges"],
+    [String(redoxCount), "redox-couple edges"],
     [String(isotopeCount), "isotope variants"],
     [state.data.meta.coverage, "coverage"]
   ];
@@ -580,9 +665,10 @@ function renderElement(record){
   if(profile){
     const list = make("div", "rank-list");
     profile.top_candidates.forEach(candidate => {
-      const item = make("button", "rank");
+      const importance = containsElementImportance(candidate.mineral_id, element.symbol);
+      const item = make("button", `rank imp-row-${importance}`);
       append(item, [
-        append(make("div", "rank-top"), [make("span", null, candidate.mineral_name), make("span", null, percent(candidate.mass_percent_bps))]),
+        append(make("div", "rank-top"), [make("span", null, candidate.mineral_name), append(make("span", null), [impBadge(importance), make("span", null, percent(candidate.mass_percent_bps))])]),
         make("small", null, `${candidate.formula} - ${shortBasis(candidate.composition_basis)}`)
       ]);
       item.addEventListener("click", () => selectRecord(candidate.mineral_id));
@@ -593,6 +679,9 @@ function renderElement(record){
     minerals.appendChild(make("p", "mut", "No curated mineral seed currently contains this element."));
   }
   dom.detailPanel.appendChild(minerals);
+
+  renderRelationList(dom.detailPanel, "Isomorphous substitution (same charge + site, similar ionic radius)", "isomorphous-substitution", element.symbol);
+  renderRelationList(dom.detailPanel, "Redox couples (selective oxidation/reduction in a leachate)", "redox-couple", element.symbol);
 
   const photons = make("div", "section");
   photons.appendChild(make("h2", null, "Photons, photos, and sources"));
@@ -625,7 +714,8 @@ function renderMineral(record){
   contains.appendChild(make("h2", null, "Connected elements"));
   const links = make("div", "chips");
   mineral.element_symbols.forEach(symbol => {
-    const elementButton = make("button", "chip", `${symbol} - ${elementName(symbol)}`);
+    const importance = containsElementImportance(mineral.id, symbol);
+    const elementButton = make("button", `chip imp-row-${importance}`, `${symbol} - ${elementName(symbol)} (${importance})`);
     elementButton.addEventListener("click", () => selectRecord(`element:${symbol}`));
     links.appendChild(elementButton);
   });
@@ -691,9 +781,10 @@ function renderEnrichment(){
   clear(dom.enrichmentList);
   if(profile){
     profile.top_candidates.forEach(candidate => {
-      const row = make("button", "rank");
+      const importance = containsElementImportance(candidate.mineral_id, state.target);
+      const row = make("button", `rank imp-row-${importance}`);
       const top = make("div", "rank-top");
-      append(top, [make("span", null, candidate.mineral_name), make("span", null, percent(candidate.mass_percent_bps))]);
+      append(top, [make("span", null, candidate.mineral_name), append(make("span", null), [impBadge(importance), make("span", null, percent(candidate.mass_percent_bps))])]);
       const track = make("div", "comp-track");
       const fill = make("div", "comp-fill");
       fill.style.width = percent(candidate.mass_percent_bps);

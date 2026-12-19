@@ -2,6 +2,8 @@
   "edges": [
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:quartz",
       "target": "element:O",
@@ -9,6 +11,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:quartz",
       "target": "element:Si",
@@ -16,6 +20,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:hematite",
       "target": "element:Fe",
@@ -23,6 +29,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:hematite",
       "target": "element:O",
@@ -30,6 +38,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:magnetite",
       "target": "element:Fe",
@@ -37,6 +47,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:magnetite",
       "target": "element:O",
@@ -44,6 +56,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:goethite",
       "target": "element:Fe",
@@ -51,6 +65,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:goethite",
       "target": "element:O",
@@ -58,6 +74,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "low",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:goethite",
       "target": "element:H",
@@ -65,6 +83,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:ilmenite",
       "target": "element:Fe",
@@ -72,6 +92,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:ilmenite",
       "target": "element:O",
@@ -79,6 +101,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:ilmenite",
       "target": "element:Ti",
@@ -86,6 +110,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:rutile",
       "target": "element:Ti",
@@ -93,6 +119,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:rutile",
       "target": "element:O",
@@ -100,6 +128,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:anatase",
       "target": "element:Ti",
@@ -107,6 +137,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:anatase",
       "target": "element:O",
@@ -114,6 +146,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:gibbsite",
       "target": "element:O",
@@ -121,6 +155,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:gibbsite",
       "target": "element:Al",
@@ -128,6 +164,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "medium",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:gibbsite",
       "target": "element:H",
@@ -135,6 +173,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:corundum",
       "target": "element:Al",
@@ -142,6 +182,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:corundum",
       "target": "element:O",
@@ -149,6 +191,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:calcite",
       "target": "element:O",
@@ -156,6 +200,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:calcite",
       "target": "element:Ca",
@@ -163,6 +209,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "medium",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:calcite",
       "target": "element:C",
@@ -170,6 +218,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:dolomite",
       "target": "element:O",
@@ -177,6 +227,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:dolomite",
       "target": "element:Ca",
@@ -184,6 +236,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "medium",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:dolomite",
       "target": "element:Mg",
@@ -191,6 +245,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "medium",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:dolomite",
       "target": "element:C",
@@ -198,6 +254,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:gypsum",
       "target": "element:O",
@@ -205,6 +263,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:gypsum",
       "target": "element:Ca",
@@ -212,6 +272,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "medium",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:gypsum",
       "target": "element:S",
@@ -219,6 +281,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "medium",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:gypsum",
       "target": "element:H",
@@ -226,6 +290,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:halite",
       "target": "element:Cl",
@@ -233,6 +299,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:halite",
       "target": "element:Na",
@@ -240,6 +308,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:sylvite",
       "target": "element:K",
@@ -247,6 +317,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:sylvite",
       "target": "element:Cl",
@@ -254,6 +326,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:fluorite",
       "target": "element:Ca",
@@ -261,6 +335,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:fluorite",
       "target": "element:F",
@@ -268,6 +344,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:apatite",
       "target": "element:Ca",
@@ -275,6 +353,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:apatite",
       "target": "element:O",
@@ -282,6 +362,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "medium",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:apatite",
       "target": "element:P",
@@ -289,6 +371,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "medium",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:apatite",
       "target": "element:F",
@@ -296,6 +380,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:spodumene",
       "target": "element:O",
@@ -303,6 +389,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:spodumene",
       "target": "element:Si",
@@ -310,6 +398,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "medium",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:spodumene",
       "target": "element:Al",
@@ -317,6 +407,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "medium",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:spodumene",
       "target": "element:Li",
@@ -324,6 +416,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:enstatite",
       "target": "element:O",
@@ -331,6 +425,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:enstatite",
       "target": "element:Si",
@@ -338,6 +434,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:enstatite",
       "target": "element:Mg",
@@ -345,6 +443,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:albite",
       "target": "element:O",
@@ -352,6 +452,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:albite",
       "target": "element:Si",
@@ -359,6 +461,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "medium",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:albite",
       "target": "element:Al",
@@ -366,6 +470,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "medium",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:albite",
       "target": "element:Na",
@@ -373,6 +479,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:anorthite",
       "target": "element:O",
@@ -380,6 +488,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:anorthite",
       "target": "element:Si",
@@ -387,6 +497,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "medium",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:anorthite",
       "target": "element:Al",
@@ -394,6 +506,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "medium",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:anorthite",
       "target": "element:Ca",
@@ -401,6 +515,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:orthoclase",
       "target": "element:O",
@@ -408,6 +524,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:orthoclase",
       "target": "element:Si",
@@ -415,6 +533,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "medium",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:orthoclase",
       "target": "element:K",
@@ -422,6 +542,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "medium",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:orthoclase",
       "target": "element:Al",
@@ -429,6 +551,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:kaolinite",
       "target": "element:O",
@@ -436,6 +560,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:kaolinite",
       "target": "element:Si",
@@ -443,6 +569,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:kaolinite",
       "target": "element:Al",
@@ -450,6 +578,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "low",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:kaolinite",
       "target": "element:H",
@@ -457,6 +587,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:muscovite",
       "target": "element:O",
@@ -464,6 +596,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:muscovite",
       "target": "element:Si",
@@ -471,6 +605,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:muscovite",
       "target": "element:Al",
@@ -478,6 +614,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "medium",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:muscovite",
       "target": "element:K",
@@ -485,6 +623,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "low",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:muscovite",
       "target": "element:H",
@@ -492,6 +632,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:biotite",
       "target": "element:O",
@@ -499,6 +641,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "medium",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:biotite",
       "target": "element:Si",
@@ -506,6 +650,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "medium",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:biotite",
       "target": "element:Fe",
@@ -513,6 +659,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "medium",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:biotite",
       "target": "element:K",
@@ -520,6 +668,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "medium",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:biotite",
       "target": "element:Mg",
@@ -527,6 +677,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "medium",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:biotite",
       "target": "element:Al",
@@ -534,6 +686,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "low",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:biotite",
       "target": "element:H",
@@ -541,6 +695,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:chalcopyrite",
       "target": "element:S",
@@ -548,6 +704,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:chalcopyrite",
       "target": "element:Cu",
@@ -555,6 +713,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:chalcopyrite",
       "target": "element:Fe",
@@ -562,6 +722,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:pyrite",
       "target": "element:S",
@@ -569,6 +731,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:pyrite",
       "target": "element:Fe",
@@ -576,6 +740,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:galena",
       "target": "element:Pb",
@@ -583,6 +749,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "medium",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:galena",
       "target": "element:S",
@@ -590,6 +758,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:sphalerite",
       "target": "element:Zn",
@@ -597,6 +767,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:sphalerite",
       "target": "element:S",
@@ -604,6 +776,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:pentlandite",
       "target": "element:Ni",
@@ -611,6 +785,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:pentlandite",
       "target": "element:S",
@@ -618,6 +794,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:pentlandite",
       "target": "element:Fe",
@@ -625,6 +803,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:cobaltite",
       "target": "element:As",
@@ -632,6 +812,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:cobaltite",
       "target": "element:Co",
@@ -639,6 +821,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "medium",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:cobaltite",
       "target": "element:S",
@@ -646,6 +830,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:monazite",
       "target": "element:O",
@@ -653,6 +839,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:monazite",
       "target": "element:Ce",
@@ -660,6 +848,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "medium",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:monazite",
       "target": "element:Nd",
@@ -667,6 +857,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "medium",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:monazite",
       "target": "element:La",
@@ -674,6 +866,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "medium",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:monazite",
       "target": "element:P",
@@ -681,6 +875,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "medium",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:monazite",
       "target": "element:Th",
@@ -688,6 +884,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:bastnasite",
       "target": "element:Ce",
@@ -695,6 +893,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:bastnasite",
       "target": "element:La",
@@ -702,6 +902,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:bastnasite",
       "target": "element:O",
@@ -709,6 +911,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "medium",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:bastnasite",
       "target": "element:F",
@@ -716,6 +920,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "medium",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:bastnasite",
       "target": "element:C",
@@ -723,6 +929,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:zircon",
       "target": "element:Zr",
@@ -730,6 +938,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:zircon",
       "target": "element:O",
@@ -737,6 +947,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "medium",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:zircon",
       "target": "element:Si",
@@ -744,6 +956,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:uraninite",
       "target": "element:U",
@@ -751,6 +965,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "medium",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:uraninite",
       "target": "element:O",
@@ -758,6 +974,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:cassiterite",
       "target": "element:Sn",
@@ -765,6 +983,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:cassiterite",
       "target": "element:O",
@@ -772,6 +992,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:chromite",
       "target": "element:Cr",
@@ -779,6 +1001,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:chromite",
       "target": "element:O",
@@ -786,6 +1010,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:chromite",
       "target": "element:Fe",
@@ -793,6 +1019,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:vanadinite",
       "target": "element:Pb",
@@ -800,6 +1028,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "medium",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:vanadinite",
       "target": "element:O",
@@ -807,6 +1037,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "medium",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:vanadinite",
       "target": "element:V",
@@ -814,6 +1046,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "medium",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:vanadinite",
       "target": "element:Cl",
@@ -821,6 +1055,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:carnotite",
       "target": "element:U",
@@ -828,6 +1064,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "high",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:carnotite",
       "target": "element:O",
@@ -835,6 +1073,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "medium",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:carnotite",
       "target": "element:V",
@@ -842,6 +1082,8 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "medium",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:carnotite",
       "target": "element:K",
@@ -849,10 +1091,780 @@
     },
     {
       "basis": "ideal_formula_mass_percent_from_formula",
+      "importance": "low",
+      "importance_rule": ">= 20% ideal mass -> high; < 2% -> low; else medium",
       "rel": "contains-element",
       "source": "mineral:carnotite",
       "target": "element:H",
       "weight_bps": 65
+    },
+    {
+      "basis": "shannon_1976_effective_ionic_radii",
+      "importance": "medium",
+      "importance_rule": "medium: chemically real ion-radius match, but not grounded in any mineral in this dataset",
+      "ion_pairs": [
+        {
+          "coordination": "VI",
+          "ion_a": "Al3+",
+          "ion_a_radius_pm": 53.5,
+          "ion_b": "Co3+",
+          "ion_b_radius_pm": 54.5,
+          "relative_radius_difference_percent": 1.87
+        }
+      ],
+      "radius_threshold_percent": 15.0,
+      "rel": "isomorphous-substitution",
+      "source": "element:Al",
+      "target": "element:Co"
+    },
+    {
+      "basis": "shannon_1976_effective_ionic_radii",
+      "importance": "medium",
+      "importance_rule": "medium: chemically real ion-radius match, but not grounded in any mineral in this dataset",
+      "ion_pairs": [
+        {
+          "coordination": "VI",
+          "ion_a": "Al3+",
+          "ion_a_radius_pm": 53.5,
+          "ion_b": "Cr3+",
+          "ion_b_radius_pm": 61.5,
+          "relative_radius_difference_percent": 14.95
+        }
+      ],
+      "radius_threshold_percent": 15.0,
+      "rel": "isomorphous-substitution",
+      "source": "element:Al",
+      "target": "element:Cr"
+    },
+    {
+      "basis": "shannon_1976_effective_ionic_radii",
+      "importance": "medium",
+      "importance_rule": "medium: chemically real ion-radius match, but not grounded in any mineral in this dataset",
+      "ion_pairs": [
+        {
+          "coordination": "VI",
+          "ion_a": "Al3+",
+          "ion_a_radius_pm": 53.5,
+          "ion_b": "Ni3+",
+          "ion_b_radius_pm": 56.0,
+          "relative_radius_difference_percent": 4.67
+        }
+      ],
+      "radius_threshold_percent": 15.0,
+      "rel": "isomorphous-substitution",
+      "source": "element:Al",
+      "target": "element:Ni"
+    },
+    {
+      "basis": "shannon_1976_effective_ionic_radii",
+      "importance": "medium",
+      "importance_rule": "medium: chemically real ion-radius match, but not grounded in any mineral in this dataset",
+      "ion_pairs": [
+        {
+          "coordination": "VI",
+          "ion_a": "Co3+",
+          "ion_a_radius_pm": 54.5,
+          "ion_b": "Cr3+",
+          "ion_b_radius_pm": 61.5,
+          "relative_radius_difference_percent": 12.84
+        }
+      ],
+      "radius_threshold_percent": 15.0,
+      "rel": "isomorphous-substitution",
+      "source": "element:Co",
+      "target": "element:Cr"
+    },
+    {
+      "basis": "shannon_1976_effective_ionic_radii",
+      "importance": "medium",
+      "importance_rule": "medium: chemically real ion-radius match, but not grounded in any mineral in this dataset",
+      "ion_pairs": [
+        {
+          "coordination": "VI",
+          "ion_a": "Co2+",
+          "ion_a_radius_pm": 74.5,
+          "ion_b": "Cu2+",
+          "ion_b_radius_pm": 73.0,
+          "relative_radius_difference_percent": 2.05
+        }
+      ],
+      "radius_threshold_percent": 15.0,
+      "rel": "isomorphous-substitution",
+      "source": "element:Co",
+      "target": "element:Cu"
+    },
+    {
+      "basis": "shannon_1976_effective_ionic_radii",
+      "importance": "medium",
+      "importance_rule": "medium: chemically real ion-radius match, but not grounded in any mineral in this dataset",
+      "ion_pairs": [
+        {
+          "coordination": "VI",
+          "ion_a": "Co2+",
+          "ion_a_radius_pm": 74.5,
+          "ion_b": "Fe2+",
+          "ion_b_radius_pm": 78.0,
+          "relative_radius_difference_percent": 4.7
+        }
+      ],
+      "radius_threshold_percent": 15.0,
+      "rel": "isomorphous-substitution",
+      "source": "element:Co",
+      "target": "element:Fe"
+    },
+    {
+      "basis": "shannon_1976_effective_ionic_radii",
+      "importance": "medium",
+      "importance_rule": "medium: chemically real ion-radius match, but not grounded in any mineral in this dataset",
+      "ion_pairs": [
+        {
+          "coordination": "VI",
+          "ion_a": "Co2+",
+          "ion_a_radius_pm": 74.5,
+          "ion_b": "Mg2+",
+          "ion_b_radius_pm": 72.0,
+          "relative_radius_difference_percent": 3.47
+        }
+      ],
+      "radius_threshold_percent": 15.0,
+      "rel": "isomorphous-substitution",
+      "source": "element:Co",
+      "target": "element:Mg"
+    },
+    {
+      "basis": "shannon_1976_effective_ionic_radii",
+      "importance": "medium",
+      "importance_rule": "medium: chemically real ion-radius match, but not grounded in any mineral in this dataset",
+      "ion_pairs": [
+        {
+          "coordination": "VI",
+          "ion_a": "Co2+",
+          "ion_a_radius_pm": 74.5,
+          "ion_b": "Mn2+",
+          "ion_b_radius_pm": 83.0,
+          "relative_radius_difference_percent": 11.41
+        }
+      ],
+      "radius_threshold_percent": 15.0,
+      "rel": "isomorphous-substitution",
+      "source": "element:Co",
+      "target": "element:Mn"
+    },
+    {
+      "basis": "shannon_1976_effective_ionic_radii",
+      "importance": "medium",
+      "importance_rule": "medium: chemically real ion-radius match, but not grounded in any mineral in this dataset",
+      "ion_pairs": [
+        {
+          "coordination": "VI",
+          "ion_a": "Co2+",
+          "ion_a_radius_pm": 74.5,
+          "ion_b": "Ni2+",
+          "ion_b_radius_pm": 69.0,
+          "relative_radius_difference_percent": 7.97
+        },
+        {
+          "coordination": "VI",
+          "ion_a": "Co3+",
+          "ion_a_radius_pm": 54.5,
+          "ion_b": "Ni3+",
+          "ion_b_radius_pm": 56.0,
+          "relative_radius_difference_percent": 2.75
+        }
+      ],
+      "radius_threshold_percent": 15.0,
+      "rel": "isomorphous-substitution",
+      "source": "element:Co",
+      "target": "element:Ni"
+    },
+    {
+      "basis": "shannon_1976_effective_ionic_radii",
+      "importance": "medium",
+      "importance_rule": "medium: chemically real ion-radius match, but not grounded in any mineral in this dataset",
+      "ion_pairs": [
+        {
+          "coordination": "VI",
+          "ion_a": "Co2+",
+          "ion_a_radius_pm": 74.5,
+          "ion_b": "Zn2+",
+          "ion_b_radius_pm": 74.0,
+          "relative_radius_difference_percent": 0.68
+        }
+      ],
+      "radius_threshold_percent": 15.0,
+      "rel": "isomorphous-substitution",
+      "source": "element:Co",
+      "target": "element:Zn"
+    },
+    {
+      "basis": "shannon_1976_effective_ionic_radii",
+      "importance": "high",
+      "importance_rule": "high: both elements co-occur in a mineral in this dataset",
+      "ion_pairs": [
+        {
+          "coordination": "VI",
+          "ion_a": "Cr3+",
+          "ion_a_radius_pm": 61.5,
+          "ion_b": "Fe3+",
+          "ion_b_radius_pm": 64.5,
+          "relative_radius_difference_percent": 4.88
+        }
+      ],
+      "radius_threshold_percent": 15.0,
+      "rel": "isomorphous-substitution",
+      "source": "element:Cr",
+      "target": "element:Fe"
+    },
+    {
+      "basis": "shannon_1976_effective_ionic_radii",
+      "importance": "medium",
+      "importance_rule": "medium: chemically real ion-radius match, but not grounded in any mineral in this dataset",
+      "ion_pairs": [
+        {
+          "coordination": "VI",
+          "ion_a": "Cr3+",
+          "ion_a_radius_pm": 61.5,
+          "ion_b": "Mn3+",
+          "ion_b_radius_pm": 64.5,
+          "relative_radius_difference_percent": 4.88
+        }
+      ],
+      "radius_threshold_percent": 15.0,
+      "rel": "isomorphous-substitution",
+      "source": "element:Cr",
+      "target": "element:Mn"
+    },
+    {
+      "basis": "shannon_1976_effective_ionic_radii",
+      "importance": "medium",
+      "importance_rule": "medium: chemically real ion-radius match, but not grounded in any mineral in this dataset",
+      "ion_pairs": [
+        {
+          "coordination": "VI",
+          "ion_a": "Cr3+",
+          "ion_a_radius_pm": 61.5,
+          "ion_b": "Ni3+",
+          "ion_b_radius_pm": 56.0,
+          "relative_radius_difference_percent": 9.82
+        }
+      ],
+      "radius_threshold_percent": 15.0,
+      "rel": "isomorphous-substitution",
+      "source": "element:Cr",
+      "target": "element:Ni"
+    },
+    {
+      "basis": "shannon_1976_effective_ionic_radii",
+      "importance": "medium",
+      "importance_rule": "medium: chemically real ion-radius match, but not grounded in any mineral in this dataset",
+      "ion_pairs": [
+        {
+          "coordination": "VI",
+          "ion_a": "Cr3+",
+          "ion_a_radius_pm": 61.5,
+          "ion_b": "Ti3+",
+          "ion_b_radius_pm": 67.0,
+          "relative_radius_difference_percent": 8.94
+        }
+      ],
+      "radius_threshold_percent": 15.0,
+      "rel": "isomorphous-substitution",
+      "source": "element:Cr",
+      "target": "element:Ti"
+    },
+    {
+      "basis": "shannon_1976_effective_ionic_radii",
+      "importance": "medium",
+      "importance_rule": "medium: chemically real ion-radius match, but not grounded in any mineral in this dataset",
+      "ion_pairs": [
+        {
+          "coordination": "VI",
+          "ion_a": "Cr3+",
+          "ion_a_radius_pm": 61.5,
+          "ion_b": "V3+",
+          "ion_b_radius_pm": 64.0,
+          "relative_radius_difference_percent": 4.07
+        }
+      ],
+      "radius_threshold_percent": 15.0,
+      "rel": "isomorphous-substitution",
+      "source": "element:Cr",
+      "target": "element:V"
+    },
+    {
+      "basis": "shannon_1976_effective_ionic_radii",
+      "importance": "high",
+      "importance_rule": "high: both elements co-occur in a mineral in this dataset",
+      "ion_pairs": [
+        {
+          "coordination": "VI",
+          "ion_a": "Cu2+",
+          "ion_a_radius_pm": 73.0,
+          "ion_b": "Fe2+",
+          "ion_b_radius_pm": 78.0,
+          "relative_radius_difference_percent": 6.85
+        }
+      ],
+      "radius_threshold_percent": 15.0,
+      "rel": "isomorphous-substitution",
+      "source": "element:Cu",
+      "target": "element:Fe"
+    },
+    {
+      "basis": "shannon_1976_effective_ionic_radii",
+      "importance": "medium",
+      "importance_rule": "medium: chemically real ion-radius match, but not grounded in any mineral in this dataset",
+      "ion_pairs": [
+        {
+          "coordination": "VI",
+          "ion_a": "Cu2+",
+          "ion_a_radius_pm": 73.0,
+          "ion_b": "Mg2+",
+          "ion_b_radius_pm": 72.0,
+          "relative_radius_difference_percent": 1.39
+        }
+      ],
+      "radius_threshold_percent": 15.0,
+      "rel": "isomorphous-substitution",
+      "source": "element:Cu",
+      "target": "element:Mg"
+    },
+    {
+      "basis": "shannon_1976_effective_ionic_radii",
+      "importance": "medium",
+      "importance_rule": "medium: chemically real ion-radius match, but not grounded in any mineral in this dataset",
+      "ion_pairs": [
+        {
+          "coordination": "VI",
+          "ion_a": "Cu2+",
+          "ion_a_radius_pm": 73.0,
+          "ion_b": "Mn2+",
+          "ion_b_radius_pm": 83.0,
+          "relative_radius_difference_percent": 13.7
+        }
+      ],
+      "radius_threshold_percent": 15.0,
+      "rel": "isomorphous-substitution",
+      "source": "element:Cu",
+      "target": "element:Mn"
+    },
+    {
+      "basis": "shannon_1976_effective_ionic_radii",
+      "importance": "medium",
+      "importance_rule": "medium: chemically real ion-radius match, but not grounded in any mineral in this dataset",
+      "ion_pairs": [
+        {
+          "coordination": "VI",
+          "ion_a": "Cu2+",
+          "ion_a_radius_pm": 73.0,
+          "ion_b": "Ni2+",
+          "ion_b_radius_pm": 69.0,
+          "relative_radius_difference_percent": 5.8
+        }
+      ],
+      "radius_threshold_percent": 15.0,
+      "rel": "isomorphous-substitution",
+      "source": "element:Cu",
+      "target": "element:Ni"
+    },
+    {
+      "basis": "shannon_1976_effective_ionic_radii",
+      "importance": "medium",
+      "importance_rule": "medium: chemically real ion-radius match, but not grounded in any mineral in this dataset",
+      "ion_pairs": [
+        {
+          "coordination": "VI",
+          "ion_a": "Cu2+",
+          "ion_a_radius_pm": 73.0,
+          "ion_b": "Zn2+",
+          "ion_b_radius_pm": 74.0,
+          "relative_radius_difference_percent": 1.37
+        }
+      ],
+      "radius_threshold_percent": 15.0,
+      "rel": "isomorphous-substitution",
+      "source": "element:Cu",
+      "target": "element:Zn"
+    },
+    {
+      "basis": "shannon_1976_effective_ionic_radii",
+      "importance": "high",
+      "importance_rule": "high: both elements co-occur in a mineral in this dataset",
+      "ion_pairs": [
+        {
+          "coordination": "VI",
+          "ion_a": "Fe2+",
+          "ion_a_radius_pm": 78.0,
+          "ion_b": "Mg2+",
+          "ion_b_radius_pm": 72.0,
+          "relative_radius_difference_percent": 8.33
+        }
+      ],
+      "radius_threshold_percent": 15.0,
+      "rel": "isomorphous-substitution",
+      "source": "element:Fe",
+      "target": "element:Mg"
+    },
+    {
+      "basis": "shannon_1976_effective_ionic_radii",
+      "importance": "medium",
+      "importance_rule": "medium: chemically real ion-radius match, but not grounded in any mineral in this dataset",
+      "ion_pairs": [
+        {
+          "coordination": "VI",
+          "ion_a": "Fe2+",
+          "ion_a_radius_pm": 78.0,
+          "ion_b": "Mn2+",
+          "ion_b_radius_pm": 83.0,
+          "relative_radius_difference_percent": 6.41
+        },
+        {
+          "coordination": "VI",
+          "ion_a": "Fe3+",
+          "ion_a_radius_pm": 64.5,
+          "ion_b": "Mn3+",
+          "ion_b_radius_pm": 64.5,
+          "relative_radius_difference_percent": 0.0
+        }
+      ],
+      "radius_threshold_percent": 15.0,
+      "rel": "isomorphous-substitution",
+      "source": "element:Fe",
+      "target": "element:Mn"
+    },
+    {
+      "basis": "shannon_1976_effective_ionic_radii",
+      "importance": "high",
+      "importance_rule": "high: both elements co-occur in a mineral in this dataset",
+      "ion_pairs": [
+        {
+          "coordination": "VI",
+          "ion_a": "Fe2+",
+          "ion_a_radius_pm": 78.0,
+          "ion_b": "Ni2+",
+          "ion_b_radius_pm": 69.0,
+          "relative_radius_difference_percent": 13.04
+        }
+      ],
+      "radius_threshold_percent": 15.0,
+      "rel": "isomorphous-substitution",
+      "source": "element:Fe",
+      "target": "element:Ni"
+    },
+    {
+      "basis": "shannon_1976_effective_ionic_radii",
+      "importance": "high",
+      "importance_rule": "high: both elements co-occur in a mineral in this dataset",
+      "ion_pairs": [
+        {
+          "coordination": "VI",
+          "ion_a": "Fe3+",
+          "ion_a_radius_pm": 64.5,
+          "ion_b": "Ti3+",
+          "ion_b_radius_pm": 67.0,
+          "relative_radius_difference_percent": 3.88
+        }
+      ],
+      "radius_threshold_percent": 15.0,
+      "rel": "isomorphous-substitution",
+      "source": "element:Fe",
+      "target": "element:Ti"
+    },
+    {
+      "basis": "shannon_1976_effective_ionic_radii",
+      "importance": "medium",
+      "importance_rule": "medium: chemically real ion-radius match, but not grounded in any mineral in this dataset",
+      "ion_pairs": [
+        {
+          "coordination": "VI",
+          "ion_a": "Fe3+",
+          "ion_a_radius_pm": 64.5,
+          "ion_b": "V3+",
+          "ion_b_radius_pm": 64.0,
+          "relative_radius_difference_percent": 0.78
+        }
+      ],
+      "radius_threshold_percent": 15.0,
+      "rel": "isomorphous-substitution",
+      "source": "element:Fe",
+      "target": "element:V"
+    },
+    {
+      "basis": "shannon_1976_effective_ionic_radii",
+      "importance": "medium",
+      "importance_rule": "medium: chemically real ion-radius match, but not grounded in any mineral in this dataset",
+      "ion_pairs": [
+        {
+          "coordination": "VI",
+          "ion_a": "Fe2+",
+          "ion_a_radius_pm": 78.0,
+          "ion_b": "Zn2+",
+          "ion_b_radius_pm": 74.0,
+          "relative_radius_difference_percent": 5.41
+        }
+      ],
+      "radius_threshold_percent": 15.0,
+      "rel": "isomorphous-substitution",
+      "source": "element:Fe",
+      "target": "element:Zn"
+    },
+    {
+      "basis": "shannon_1976_effective_ionic_radii",
+      "importance": "medium",
+      "importance_rule": "medium: chemically real ion-radius match, but not grounded in any mineral in this dataset",
+      "ion_pairs": [
+        {
+          "coordination": "VI",
+          "ion_a": "Mg2+",
+          "ion_a_radius_pm": 72.0,
+          "ion_b": "Ni2+",
+          "ion_b_radius_pm": 69.0,
+          "relative_radius_difference_percent": 4.35
+        }
+      ],
+      "radius_threshold_percent": 15.0,
+      "rel": "isomorphous-substitution",
+      "source": "element:Mg",
+      "target": "element:Ni"
+    },
+    {
+      "basis": "shannon_1976_effective_ionic_radii",
+      "importance": "medium",
+      "importance_rule": "medium: chemically real ion-radius match, but not grounded in any mineral in this dataset",
+      "ion_pairs": [
+        {
+          "coordination": "VI",
+          "ion_a": "Mg2+",
+          "ion_a_radius_pm": 72.0,
+          "ion_b": "Zn2+",
+          "ion_b_radius_pm": 74.0,
+          "relative_radius_difference_percent": 2.78
+        }
+      ],
+      "radius_threshold_percent": 15.0,
+      "rel": "isomorphous-substitution",
+      "source": "element:Mg",
+      "target": "element:Zn"
+    },
+    {
+      "basis": "shannon_1976_effective_ionic_radii",
+      "importance": "medium",
+      "importance_rule": "medium: chemically real ion-radius match, but not grounded in any mineral in this dataset",
+      "ion_pairs": [
+        {
+          "coordination": "VI",
+          "ion_a": "Mn3+",
+          "ion_a_radius_pm": 64.5,
+          "ion_b": "Ti3+",
+          "ion_b_radius_pm": 67.0,
+          "relative_radius_difference_percent": 3.88
+        },
+        {
+          "coordination": "VI",
+          "ion_a": "Mn4+",
+          "ion_a_radius_pm": 53.0,
+          "ion_b": "Ti4+",
+          "ion_b_radius_pm": 60.5,
+          "relative_radius_difference_percent": 14.15
+        }
+      ],
+      "radius_threshold_percent": 15.0,
+      "rel": "isomorphous-substitution",
+      "source": "element:Mn",
+      "target": "element:Ti"
+    },
+    {
+      "basis": "shannon_1976_effective_ionic_radii",
+      "importance": "medium",
+      "importance_rule": "medium: chemically real ion-radius match, but not grounded in any mineral in this dataset",
+      "ion_pairs": [
+        {
+          "coordination": "VI",
+          "ion_a": "Mn3+",
+          "ion_a_radius_pm": 64.5,
+          "ion_b": "V3+",
+          "ion_b_radius_pm": 64.0,
+          "relative_radius_difference_percent": 0.78
+        }
+      ],
+      "radius_threshold_percent": 15.0,
+      "rel": "isomorphous-substitution",
+      "source": "element:Mn",
+      "target": "element:V"
+    },
+    {
+      "basis": "shannon_1976_effective_ionic_radii",
+      "importance": "medium",
+      "importance_rule": "medium: chemically real ion-radius match, but not grounded in any mineral in this dataset",
+      "ion_pairs": [
+        {
+          "coordination": "VI",
+          "ion_a": "Mn2+",
+          "ion_a_radius_pm": 83.0,
+          "ion_b": "Zn2+",
+          "ion_b_radius_pm": 74.0,
+          "relative_radius_difference_percent": 12.16
+        }
+      ],
+      "radius_threshold_percent": 15.0,
+      "rel": "isomorphous-substitution",
+      "source": "element:Mn",
+      "target": "element:Zn"
+    },
+    {
+      "basis": "shannon_1976_effective_ionic_radii",
+      "importance": "medium",
+      "importance_rule": "medium: chemically real ion-radius match, but not grounded in any mineral in this dataset",
+      "ion_pairs": [
+        {
+          "coordination": "VI",
+          "ion_a": "Ni3+",
+          "ion_a_radius_pm": 56.0,
+          "ion_b": "V3+",
+          "ion_b_radius_pm": 64.0,
+          "relative_radius_difference_percent": 14.29
+        }
+      ],
+      "radius_threshold_percent": 15.0,
+      "rel": "isomorphous-substitution",
+      "source": "element:Ni",
+      "target": "element:V"
+    },
+    {
+      "basis": "shannon_1976_effective_ionic_radii",
+      "importance": "medium",
+      "importance_rule": "medium: chemically real ion-radius match, but not grounded in any mineral in this dataset",
+      "ion_pairs": [
+        {
+          "coordination": "VI",
+          "ion_a": "Ni2+",
+          "ion_a_radius_pm": 69.0,
+          "ion_b": "Zn2+",
+          "ion_b_radius_pm": 74.0,
+          "relative_radius_difference_percent": 7.25
+        }
+      ],
+      "radius_threshold_percent": 15.0,
+      "rel": "isomorphous-substitution",
+      "source": "element:Ni",
+      "target": "element:Zn"
+    },
+    {
+      "basis": "shannon_1976_effective_ionic_radii",
+      "importance": "medium",
+      "importance_rule": "medium: chemically real ion-radius match, but not grounded in any mineral in this dataset",
+      "ion_pairs": [
+        {
+          "coordination": "VI",
+          "ion_a": "Sn4+",
+          "ion_a_radius_pm": 69.0,
+          "ion_b": "Ti4+",
+          "ion_b_radius_pm": 60.5,
+          "relative_radius_difference_percent": 14.05
+        }
+      ],
+      "radius_threshold_percent": 15.0,
+      "rel": "isomorphous-substitution",
+      "source": "element:Sn",
+      "target": "element:Ti"
+    },
+    {
+      "basis": "shannon_1976_effective_ionic_radii",
+      "importance": "medium",
+      "importance_rule": "medium: chemically real ion-radius match, but not grounded in any mineral in this dataset",
+      "ion_pairs": [
+        {
+          "coordination": "VI",
+          "ion_a": "Sn4+",
+          "ion_a_radius_pm": 69.0,
+          "ion_b": "Zr4+",
+          "ion_b_radius_pm": 72.0,
+          "relative_radius_difference_percent": 4.35
+        }
+      ],
+      "radius_threshold_percent": 15.0,
+      "rel": "isomorphous-substitution",
+      "source": "element:Sn",
+      "target": "element:Zr"
+    },
+    {
+      "basis": "shannon_1976_effective_ionic_radii",
+      "importance": "medium",
+      "importance_rule": "medium: chemically real ion-radius match, but not grounded in any mineral in this dataset",
+      "ion_pairs": [
+        {
+          "coordination": "VI",
+          "ion_a": "Ti3+",
+          "ion_a_radius_pm": 67.0,
+          "ion_b": "V3+",
+          "ion_b_radius_pm": 64.0,
+          "relative_radius_difference_percent": 4.69
+        }
+      ],
+      "radius_threshold_percent": 15.0,
+      "rel": "isomorphous-substitution",
+      "source": "element:Ti",
+      "target": "element:V"
+    },
+    {
+      "basis": "standard_reduction_potentials_25c_vs_she",
+      "couple_a": {
+        "half_reaction": "Fe3+ + e- -> Fe2+",
+        "label": "Fe3+/Fe2+",
+        "volts": 0.771
+      },
+      "couple_b": {
+        "half_reaction": "Cr2O7^2- + 14H+ + 6e- -> 2Cr3+ + 7H2O",
+        "label": "Cr2O7^2-/Cr3+",
+        "volts": 1.36
+      },
+      "importance": "high",
+      "importance_rule": "high: both elements co-occur in a mineral in this dataset",
+      "note": "Separation basis for Fe/Cr in steel-slag and chromite leach liquors: Fe3+/Fe2+ and Cr(VI)/Cr(III) sit far enough apart in potential to selectively oxidise/reduce one without the other.",
+      "potential_difference_v": 0.589,
+      "rel": "redox-couple",
+      "source": "element:Cr",
+      "target": "element:Fe"
+    },
+    {
+      "basis": "standard_reduction_potentials_25c_vs_she",
+      "couple_a": {
+        "half_reaction": "Cu2+ + e- -> Cu+",
+        "label": "Cu2+/Cu+",
+        "volts": 0.159
+      },
+      "couple_b": {
+        "half_reaction": "Fe3+ + e- -> Fe2+",
+        "label": "Fe3+/Fe2+",
+        "volts": 0.771
+      },
+      "importance": "high",
+      "importance_rule": "high: both elements co-occur in a mineral in this dataset",
+      "note": "Basis of ferric leaching of chalcopyrite (CuFeS2): Fe3+ is a strong enough oxidant relative to the Cu2+/Cu+ couple to drive copper dissolution.",
+      "potential_difference_v": 0.612,
+      "rel": "redox-couple",
+      "source": "element:Cu",
+      "target": "element:Fe"
+    },
+    {
+      "basis": "standard_reduction_potentials_25c_vs_she",
+      "couple_a": {
+        "half_reaction": "UO2^2+ + 4H+ + 2e- -> U4+ + 2H2O",
+        "label": "UO2^2+/U4+",
+        "volts": 0.327
+      },
+      "couple_b": {
+        "half_reaction": "VO2^+ + 2H+ + e- -> VO^2+ + H2O (V(V)/V(IV); the VRFB positive-electrolyte couple)",
+        "label": "VO2^+/VO^2+",
+        "volts": 1.0
+      },
+      "importance": "high",
+      "importance_rule": "high: both elements co-occur in a mineral in this dataset",
+      "note": "Carnotite (K2(UO2)2(VO4)2.3H2O) ore processing separates U and V by exploiting that U(VI)/U(IV) and V(V)/V(IV) respond differently to the same redox/pH adjustment.",
+      "potential_difference_v": 0.673,
+      "rel": "redox-couple",
+      "source": "element:U",
+      "target": "element:V"
     }
   ],
   "elements": [
@@ -10955,6 +11967,17 @@
     "composition_basis": "ideal_formula_mass_percent_from_formula",
     "composition_note": "Percentages are ideal formula mass percentages; real samples and ore bodies vary by deposit and assay.",
     "coverage": "pubchem_all_118_elements_curated_mineral_seed_not_exhaustive",
+    "edge_types": {
+      "contains-element": "mineral -> element, weighted by ideal mass-percent; importance: see contains_element_importance() in the build script.",
+      "deliberately_excluded": "atomic-number adjacency (Z, Z+1), period adjacency, group adjacency: true but chemically arbitrary orderings that would only add noise on top of the two edge types above.",
+      "importance_levels": [
+        "high",
+        "medium",
+        "low"
+      ],
+      "isomorphous-substitution": "element <-> element (symbols sorted), both carry a common ion of matching charge and coordination number whose Shannon (1976) radii differ by at most 15% (relative to the smaller radius) -- the real reason Fe/Cr/V/Al/Mg/Mn/Ni/Co/Cu/Zn mix into the same mineral lattices and are hard to separate by physical means alone.",
+      "redox-couple": "element <-> element (symbols sorted), both already co-occurring in a mineral in this dataset, carrying the standard reduction potentials (E\u00b0) of their relevant aqueous couples -- the real basis for separating them by selective oxidation/reduction in a leachate."
+    },
     "routes": {
       "display_mirror": "https://5mart.ml/intel/chemistry-minerals.html",
       "github_pages": "https://knitweb.github.io/chemistry-minerals.html",
@@ -10981,10 +12004,18 @@
       {
         "name": "Wikimedia Commons media search",
         "url": "https://commons.wikimedia.org/"
+      },
+      {
+        "name": "Shannon (1976) effective ionic radii, Acta Cryst. A32, 751-767 (mirrored at knowledgedoor.com)",
+        "url": "https://www.knowledgedoor.com/2/elements_handbook/shannon-prewitt_effective_ionic_radius.html"
+      },
+      {
+        "name": "Standard reduction potentials by value (BCcampus Introductory Chemistry, Appendix E)",
+        "url": "https://chem.libretexts.org/Ancillary_Materials/Reference/Reference_Tables/Electrochemistry_Tables/P2%3A_Standard_Reduction_Potentials_by_Value"
       }
     ],
     "title": "KnitWeb Chemistry + Mineral Enrichment Index",
-    "updated_at": "2026-07-02",
+    "updated_at": "2026-12-19",
     "weave_kind": "public_p2p_seed_graph"
   },
   "minerals": [
